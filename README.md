@@ -1,14 +1,4 @@
-## Hi there 👋
-
-<!--
-**Alaa-Adwen/Alaa-Adwen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...<div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:22D3EE&height=180&section=header&text=Alaa%20Adwen&fontSize=54&fontColor=ffffff&fontAlignY=34&desc=Full-Stack%20Developer&descAlignY=54&descSize=20" width="100%" />
 
@@ -123,8 +113,3 @@ I'm a full-stack developer who enjoys taking an idea from a blank folder to some
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:6366F1&height=120&section=footer" width="100%" />
 
 </div>
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
